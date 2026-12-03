@@ -1,201 +1,139 @@
 {
   "PlayerData": [],
   "ClubData": [
-    {
-      "ID": 1001,
-      "Name": "Wisła Kraków",
-      "ShortName": "WIS",
-      "ImageURL": "<insert imageurl>"
-    },
-    {
-      "ID": 1002,
-      "Name": "Ruch Chorzów",
-      "ShortName": "RCH",
-      "ImageURL": "<insert imageurl>"
-    },
-    {
-      "ID": 1003,
-      "Name": "ŁKS Łódź",
-      "ShortName": "ŁKS",
-      "ImageURL": "<insert imageurl>"
-    },
-    {
-      "ID": 1004,
-      "Name": "Miedź Legnica",
-      "ShortName": "MIE",
-      "ImageURL": "<insert imageurl>"
-    },
-    {
-      "ID": 1005,
-      "Name": "Górnik Łęczna",
-      "ShortName": "GŁĘ",
-      "ImageURL": "<insert imageurl>"
-    },
-    {
-      "ID": 1006,
-      "Name": "Odra Opole",
-      "ShortName": "ODR",
-      "ImageURL": "<insert imageurl>"
-    },
-    {
-      "ID": 1007,
-      "Name": "Wisła Płock",
-      "ShortName": "WPŁ",
-      "ImageURL": "<insert imageurl>"
-    },
-    {
-      "ID": 1008,
-      "Name": "Bruk-Bet Termalica Nieciecza",
-      "ShortName": "BBT",
-      "ImageURL": "<insert imageurl>"
-    },
-    {
-      "ID": 1009,
-      "Name": "Polonia Warszawa",
-      "ShortName": "POL",
-      "ImageURL": "<insert imageurl>"
-    },
-    {
-      "ID": 1010,
-      "Name": "Znicz Pruszków",
-      "ShortName": "ZNI",
-      "ImageURL": "<insert imageurl>"
-    },
-    {
-      "ID": 1011,
-      "Name": "Chrobry Głogów",
-      "ShortName": "CHR",
-      "ImageURL": "<insert imageurl>"
-    },
-    {
-      "ID": 1012,
-      "Name": "Stal Rzeszów",
-      "ShortName": "STR",
-      "ImageURL": "<insert imageurl>"
-    },
-    {
-      "ID": 1013,
-      "Name": "GKS Tychy",
-      "ShortName": "TYC",
-      "ImageURL": "<insert imageurl>"
-    },
-    {
-      "ID": 1014,
-      "Name": "Arka Gdynia",
-      "ShortName": "ARK",
-      "ImageURL": "<insert imageurl>"
-    },
-    {
-      "ID": 1015,
-      "Name": "Warta Poznań",
-      "ShortName": "WAR",
-      "ImageURL": "<insert imageurl>"
-    },
-    {
-      "ID": 1016,
-      "Name": "Pogoń Siedlce",
-      "ShortName": "POG",
-      "ImageURL": "<insert imageurl>"
-    },
-    {
-      "ID": 1017,
-      "Name": "Kotwica Kołobrzeg",
-      "ShortName": "KOT",
-      "ImageURL": "<insert imageurl>"
-    },
-    {
-      "ID": 1018,
-      "Name": "Stal Stalowa Wola",
-      "ShortName": "SSW",
-      "ImageURL": "<insert imageurl>"
-    }
+    { "ID": 101, "Name": "Jagiellonia Białystok", "ShortName": "JAG", "ImageURL": "<insert imageurl>" },
+    { "ID": 102, "Name": "Lech Poznań", "ShortName": "LPO", "ImageURL": "<insert imageurl>" },
+    { "ID": 103, "Name": "Legia Warszawa", "ShortName": "LEG", "ImageURL": "<insert imageurl>" },
+    { "ID": 104, "Name": "Raków Częstochowa", "ShortName": "RAK", "ImageURL": "<insert imageurl>" },
+    { "ID": 105, "Name": "Pogoń Szczecin", "ShortName": "POG", "ImageURL": "<insert imageurl>" },
+    { "ID": 106, "Name": "Górnik Zabrze", "ShortName": "GÓR", "ImageURL": "<insert imageurl>" },
+    { "ID": 107, "Name": "Widzew Łódź", "ShortName": "WID", "ImageURL": "<insert imageurl>" },
+    { "ID": 108, "Name": "Cracovia", "ShortName": "CRA", "ImageURL": "<insert imageurl>" },
+    { "ID": 109, "Name": "Piast Gliwice", "ShortName": "PIA", "ImageURL": "<insert imageurl>" },
+    { "ID": 110, "Name": "Zagłębie Lubin", "ShortName": "ZAG", "ImageURL": "<insert imageurl>" },
+    { "ID": 111, "Name": "Radomiak Radom", "ShortName": "RAD", "ImageURL": "<insert imageurl>" },
+    { "ID": 112, "Name": "Korona Kielce", "ShortName": "KOR", "ImageURL": "<insert imageurl>" },
+    { "ID": 113, "Name": "Motor Lublin", "ShortName": "MOT", "ImageURL": "<insert imageurl>" },
+    { "ID": 114, "Name": "GKS Katowice", "ShortName": "GKS", "ImageURL": "<insert imageurl>" },
+    { "ID": 115, "Name": "Śląsk Wrocław", "ShortName": "ŚLĄ", "ImageURL": "<insert imageurl>" },
+    { "ID": 116, "Name": "Wisła Kraków", "ShortName": "WKR", "ImageURL": "<insert imageurl>" },
+    { "ID": 117, "Name": "Wisła Płock", "ShortName": "WPŁ", "ImageURL": "<insert imageurl>" },
+    { "ID": 118, "Name": "Wieczysta Kraków", "ShortName": "WIE", "ImageURL": "<insert imageurl>" },
+
+    { "ID": 201, "Name": "Lechia Gdańsk", "ShortName": "LGD", "ImageURL": "<insert imageurl>" },
+    { "ID": 202, "Name": "Arka Gdynia", "ShortName": "ARK", "ImageURL": "<insert imageurl>" },
+    { "ID": 203, "Name": "Stal Mielec", "ShortName": "SMI", "ImageURL": "<insert imageurl>" },
+    { "ID": 204, "Name": "Puszcza Niepołomice", "ShortName": "PUS", "ImageURL": "<insert imageurl>" },
+    { "ID": 205, "Name": "Ruch Chorzów", "ShortName": "RCH", "ImageURL": "<insert imageurl>" },
+    { "ID": 206, "Name": "ŁKS Łódź", "ShortName": "ŁKS", "ImageURL": "<insert imageurl>" },
+    { "ID": 207, "Name": "Miedź Legnica", "ShortName": "MIE", "ImageURL": "<insert imageurl>" },
+    { "ID": 208, "Name": "Bruk-Bet Termalica Nieciecza", "ShortName": "BBT", "ImageURL": "<insert imageurl>" },
+    { "ID": 209, "Name": "Polonia Warszawa", "ShortName": "POL", "ImageURL": "<insert imageurl>" },
+    { "ID": 210, "Name": "Stal Rzeszów", "ShortName": "SRZ", "ImageURL": "<insert imageurl>" },
+    { "ID": 211, "Name": "Chrobry Głogów", "ShortName": "CHR", "ImageURL": "<insert imageurl>" },
+    { "ID": 212, "Name": "Odra Opole", "ShortName": "ODR", "ImageURL": "<insert imageurl>" },
+    { "ID": 213, "Name": "Warta Poznań", "ShortName": "WAR", "ImageURL": "<insert imageurl>" },
+    { "ID": 214, "Name": "Pogoń Siedlce", "ShortName": "PSI", "ImageURL": "<insert imageurl>" },
+    { "ID": 215, "Name": "Polonia Bytom", "ShortName": "PBY", "ImageURL": "<insert imageurl>" },
+    { "ID": 216, "Name": "Podbeskidzie Bielsko-Biała", "ShortName": "POD", "ImageURL": "<insert imageurl>" },
+    { "ID": 217, "Name": "Pogoń Grodzisk Mazowiecki", "ShortName": "PGM", "ImageURL": "<insert imageurl>" },
+    { "ID": 218, "Name": "Unia Skierniewice", "ShortName": "UNI", "ImageURL": "<insert imageurl>" },
+
+    { "ID": 301, "Name": "Zawisza Bydgoszcz", "ShortName": "ZAW", "ImageURL": "<insert imageurl>" },
+    { "ID": 302, "Name": "Chojniczanka Chojnice", "ShortName": "CHO", "ImageURL": "<insert imageurl>" },
+    { "ID": 303, "Name": "Olimpia Grudziądz", "ShortName": "OLI", "ImageURL": "<insert imageurl>" },
+    { "ID": 304, "Name": "Górnik Łęczna", "ShortName": "GŁĘ", "ImageURL": "<insert imageurl>" },
+    { "ID": 305, "Name": "Stal Stalowa Wola", "ShortName": "SSW", "ImageURL": "<insert imageurl>" },
+    { "ID": 306, "Name": "Resovia Rzeszów", "ShortName": "RES", "ImageURL": "<insert imageurl>" },
+    { "ID": 307, "Name": "Znicz Pruszków", "ShortName": "ZNI", "ImageURL": "<insert imageurl>" },
+    { "ID": 308, "Name": "GKS Tychy", "ShortName": "TYC", "ImageURL": "<insert imageurl>" },
+    { "ID": 309, "Name": "Sandecja Nowy Sącz", "ShortName": "SAN", "ImageURL": "<insert imageurl>" },
+    { "ID": 310, "Name": "Hutnik Kraków", "ShortName": "HUT", "ImageURL": "<insert imageurl>" },
+    { "ID": 311, "Name": "Świt Szczecin", "ShortName": "ŚWI", "ImageURL": "<insert imageurl>" },
+    { "ID": 312, "Name": "Lechia Zielona Góra", "ShortName": "LZG", "ImageURL": "<insert imageurl>" },
+    { "ID": 313, "Name": "Sokół Kleczew", "ShortName": "SOK", "ImageURL": "<insert imageurl>" },
+    { "ID": 314, "Name": "Podhale Nowy Targ", "ShortName": "POD", "ImageURL": "<insert imageurl>" },
+    { "ID": 315, "Name": "Avia Świdnik", "ShortName": "AVI", "ImageURL": "<insert imageurl>" },
+    { "ID": 316, "Name": "Rekord Bielsko-Biała", "ShortName": "REK", "ImageURL": "<insert imageurl>" },
+    { "ID": 317, "Name": "Legia II Warszawa", "ShortName": "LII", "ImageURL": "<insert imageurl>" },
+    { "ID": 318, "Name": "Śląsk II Wrocław", "ShortName": "ŚII", "ImageURL": "<insert imageurl>" },
+
+    { "ID": 401, "Name": "Wigry Suwałki", "ShortName": "WIG", "ImageURL": "<insert imageurl>" },
+    { "ID": 402, "Name": "Olimpia Elbląg", "ShortName": "OEL", "ImageURL": "<insert imageurl>" },
+    { "ID": 403, "Name": "ŁKS Łomża", "ShortName": "ŁOM", "ImageURL": "<insert imageurl>" },
+    { "ID": 404, "Name": "Świt Nowy Dwór Mazowiecki", "ShortName": "ŚND", "ImageURL": "<insert imageurl>" },
+    { "ID": 405, "Name": "Pelikan Łowicz", "ShortName": "PEL", "ImageURL": "<insert imageurl>" },
+    { "ID": 406, "Name": "Lechia Tomaszów Mazowiecki", "ShortName": "LTM", "ImageURL": "<insert imageurl>" },
+    { "ID": 407, "Name": "Warta Sieradz", "ShortName": "WSI", "ImageURL": "<insert imageurl>" },
+    { "ID": 408, "Name": "Mławianka Mława", "ShortName": "MŁA", "ImageURL": "<insert imageurl>" }
   ],
   "LeagueData": [
     {
-      "ID": 101,
-      "Name": "Betclic 1. Liga",
+      "ID": 1,
+      "Name": "Ekstraklasa",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 2,
+      "Name": "I Liga",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 3,
+      "Name": "II Liga",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 4,
+      "Name": "III Liga - Grupa I",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 5,
+      "Name": "III Liga - Grupa II",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 6,
+      "Name": "III Liga - Grupa III",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 7,
+      "Name": "III Liga - Grupa IV",
       "ImageURL": "<insert imageurl>"
     }
   ],
   "CupData": [
     {
-      "ID": 201,
+      "ID": 1,
       "Name": "Puchar Polski",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 2,
+      "Name": "Superpuchar Polski",
       "ImageURL": "<insert imageurl>"
     }
   ],
   "StadiumData": [
-    {
-      "ID": 1001,
-      "Name": "Stadion Miejski im. Henryka Reymana"
-    },
-    {
-      "ID": 1002,
-      "Name": "Stadion Śląski"
-    },
-    {
-      "ID": 1003,
-      "Name": "Stadion Miejski im. Władysława Króla"
-    },
-    {
-      "ID": 1004,
-      "Name": "Stadion Miejski im. Orła Białego"
-    },
-    {
-      "ID": 1005,
-      "Name": "Stadion Górnika Łęczna"
-    },
-    {
-      "ID": 1006,
-      "Name": "Itaka Arena"
-    },
-    {
-      "ID": 1007,
-      "Name": "Orlen Stadion im. Kazimierza Górskiego"
-    },
-    {
-      "ID": 1008,
-      "Name": "Stadion Sportowy Bruk-Bet Termalica"
-    },
-    {
-      "ID": 1009,
-      "Name": "Stadion im. gen. Kazimierza Sosnkowskiego"
-    },
-    {
-      "ID": 1010,
-      "Name": "Stadion MZOS Znicz"
-    },
-    {
-      "ID": 1011,
-      "Name": "Stadion GOS w Głogowie"
-    },
-    {
-      "ID": 1012,
-      "Name": "Stadion Miejski Stal w Rzeszowie"
-    },
-    {
-      "ID": 1013,
-      "Name": "Stadion Miejski w Tychach"
-    },
-    {
-      "ID": 1014,
-      "Name": "Stadion Miejski w Gdyni"
-    },
-    {
-      "ID": 1015,
-      "Name": "Stadion Dyskobolii Grodzisk Wielkopolski"
-    },
-    {
-      "ID": 1016,
-      "Name": "Stadion ROSRRiT w Siedlcach"
-    },
-    {
-      "ID": 1017,
-      "Name": "Stadion Miejski im. Sebastiana Karpiniuka"
-    },
-    {
-      "ID": 1018,
-      "Name": "Podkarpackie Centrum Piłki Nożnej"
-    }
+    { "ID": 101, "Name": "Chorten Arena" },
+    { "ID": 102, "Name": "Enea Stadion" },
+    { "ID": 103, "Name": "Stadion Miejski Legii Warszawa im. Marszałka J. Piłsudskiego" },
+    { "ID": 104, "Name": "Miejski Stadion Piłkarski Raków" },
+    { "ID": 105, "Name": "Stadion Miejski im. Floriana Krygiera" },
+    { "ID": 106, "Name": "Arena Zabrze" },
+    { "ID": 107, "Name": "Serce Łodzi - Stadion Widzewa Łódź" },
+    { "ID": 108, "Name": "Stadion Miejski im. Józefa Piłsudskiego" },
+    { "ID": 109, "Name": "Stadion Miejski w Gliwicach im. Piotra Wieczorka" },
+    { "ID": 110, "Name": "Stadion KGHM Zagłębie Arena" },
+    { "ID": 111, "Name": "Stadion RKS Radomiak" },
+    { "ID": 112, "Name": "Exbud Arena" },
+    { "ID": 113, "Name": "Motor Lublin Arena" },
+    { "ID": 114, "Name": "Stadion Miejski w Katowicach" },
+    { "ID": 115, "Name": "Tarczyński Arena Wrocław" },
+    { "ID": 116, "Name": "Synerise Arena Kraków - Stadion Miejski im. Henryka Reymana" },
+    { "ID": 117, "Name": "ORLEN Stadion im. Kazimierza Górskiego" },
+    { "ID": 118, "Name": "Stadion Garbarni / Stadion Miejski (Wieczysta)" }
   ]
 }
