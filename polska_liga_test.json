@@ -1,13 +1,201 @@
 {
-    "PlayerData": [],
-    "ClubData": [],
-    "LeagueData": [
-        {
-            "ID": 28,
-            "Name": "TEST POLSKA - NIE JEST TO NOWA LIGA",
-            "ImageURL": ""
-        }
-    ],
-    "CupData": [],
-    "StadiumData": []
+  "PlayerData": [],
+  "ClubData": [
+    {
+      "ID": 1001,
+      "Name": "Wisła Kraków",
+      "ShortName": "WIS",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 1002,
+      "Name": "Ruch Chorzów",
+      "ShortName": "RCH",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 1003,
+      "Name": "ŁKS Łódź",
+      "ShortName": "ŁKS",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 1004,
+      "Name": "Miedź Legnica",
+      "ShortName": "MIE",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 1005,
+      "Name": "Górnik Łęczna",
+      "ShortName": "GŁĘ",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 1006,
+      "Name": "Odra Opole",
+      "ShortName": "ODR",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 1007,
+      "Name": "Wisła Płock",
+      "ShortName": "WPŁ",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 1008,
+      "Name": "Bruk-Bet Termalica Nieciecza",
+      "ShortName": "BBT",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 1009,
+      "Name": "Polonia Warszawa",
+      "ShortName": "POL",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 1010,
+      "Name": "Znicz Pruszków",
+      "ShortName": "ZNI",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 1011,
+      "Name": "Chrobry Głogów",
+      "ShortName": "CHR",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 1012,
+      "Name": "Stal Rzeszów",
+      "ShortName": "STR",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 1013,
+      "Name": "GKS Tychy",
+      "ShortName": "TYC",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 1014,
+      "Name": "Arka Gdynia",
+      "ShortName": "ARK",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 1015,
+      "Name": "Warta Poznań",
+      "ShortName": "WAR",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 1016,
+      "Name": "Pogoń Siedlce",
+      "ShortName": "POG",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 1017,
+      "Name": "Kotwica Kołobrzeg",
+      "ShortName": "KOT",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 1018,
+      "Name": "Stal Stalowa Wola",
+      "ShortName": "SSW",
+      "ImageURL": "<insert imageurl>"
+    }
+  ],
+  "LeagueData": [
+    {
+      "ID": 101,
+      "Name": "Betclic 1. Liga",
+      "ImageURL": "<insert imageurl>"
+    }
+  ],
+  "CupData": [
+    {
+      "ID": 201,
+      "Name": "Puchar Polski",
+      "ImageURL": "<insert imageurl>"
+    }
+  ],
+  "StadiumData": [
+    {
+      "ID": 1001,
+      "Name": "Stadion Miejski im. Henryka Reymana"
+    },
+    {
+      "ID": 1002,
+      "Name": "Stadion Śląski"
+    },
+    {
+      "ID": 1003,
+      "Name": "Stadion Miejski im. Władysława Króla"
+    },
+    {
+      "ID": 1004,
+      "Name": "Stadion Miejski im. Orła Białego"
+    },
+    {
+      "ID": 1005,
+      "Name": "Stadion Górnika Łęczna"
+    },
+    {
+      "ID": 1006,
+      "Name": "Itaka Arena"
+    },
+    {
+      "ID": 1007,
+      "Name": "Orlen Stadion im. Kazimierza Górskiego"
+    },
+    {
+      "ID": 1008,
+      "Name": "Stadion Sportowy Bruk-Bet Termalica"
+    },
+    {
+      "ID": 1009,
+      "Name": "Stadion im. gen. Kazimierza Sosnkowskiego"
+    },
+    {
+      "ID": 1010,
+      "Name": "Stadion MZOS Znicz"
+    },
+    {
+      "ID": 1011,
+      "Name": "Stadion GOS w Głogowie"
+    },
+    {
+      "ID": 1012,
+      "Name": "Stadion Miejski Stal w Rzeszowie"
+    },
+    {
+      "ID": 1013,
+      "Name": "Stadion Miejski w Tychach"
+    },
+    {
+      "ID": 1014,
+      "Name": "Stadion Miejski w Gdyni"
+    },
+    {
+      "ID": 1015,
+      "Name": "Stadion Dyskobolii Grodzisk Wielkopolski"
+    },
+    {
+      "ID": 1016,
+      "Name": "Stadion ROSRRiT w Siedlcach"
+    },
+    {
+      "ID": 1017,
+      "Name": "Stadion Miejski im. Sebastiana Karpiniuka"
+    },
+    {
+      "ID": 1018,
+      "Name": "Podkarpackie Centrum Piłki Nożnej"
+    }
+  ]
 }
